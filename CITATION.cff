@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "AI's Environmental Footprint: A Reality Check"
+message: "If you use this explorer or its figures, please cite it and the primary sources it draws on."
+type: software
+authors:
+  - family-names: Quistberg
+    given-names: D. Alex
+    email: daq26@drexel.edu
+    affiliation: "Urban Health Collaborative, Drexel University Dornsife School of Public Health"
+abstract: >-
+  Interactive explorer asking how much energy and water one AI query actually
+  uses, and how that compares to things people already do every day. Credible
+  public estimates disagree by 10-30x depending on methodology, so the tool
+  shows ranges with sources, not single truths. It places AI tasks, from a
+  small-model text query to a working day of agentic AI, on the same energy,
+  water and carbon scale as everyday activities; compares an AI-assisted task
+  with doing it yourself and an AI agent with a human researcher; shows the
+  effect of right-sizing the model; and covers the aggregate numbers, the AI
+  share of data-center electricity, where demand growth is coming from, why
+  public estimates disagree, what the tool does not measure, and what is not
+  yet known.
+keywords:
+  - artificial intelligence
+  - environmental footprint
+  - energy use
+  - water use
+  - carbon emissions
+  - data centers
+  - sustainability
+license: CC-BY-4.0
+url: "https://aquistbe.github.io/ai-footprint-explorer/"
+repository-code: "https://github.com/aquistbe/ai-footprint-explorer"
