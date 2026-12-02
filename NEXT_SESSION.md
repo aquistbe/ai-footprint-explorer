@@ -6,8 +6,6 @@ Read CURRENT_STATE.md first.
 
 1. Unlock 1Password (commits are signed and the remote is SSH).
 2. `cd ~/code/ai-footprint-explorer && git pull`
-3. Check whether DSPH PR #2 has been merged:
-   https://github.com/aquistbe/DSPH-Faculty-and-Staff-AI-Training/pull/2
 
 ## Updating figures
 

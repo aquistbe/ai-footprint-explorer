@@ -1,6 +1,6 @@
 # Current state
 
-As of 2026-12-01.
+As of 2026-12-02.
 
 ## What this repo is
 
@@ -48,9 +48,8 @@ on 2026-11-30, with its git history.
 - DSPH PR #1 (merged): the old page `interactive/ai-footprint-explorer.html` is now a redirect stub
   to the live site here, all `.qmd` links use the new URL, and the DSPH CHANGELOG has a move entry
   saying later figure changes are logged here.
-- DSPH PR #2 (**open**, awaiting review):
-  https://github.com/aquistbe/DSPH-Faculty-and-Staff-AI-Training/pull/2 points the Resources page's
-  "changelog" link to this repo's CHANGELOG.
+- DSPH PR #2 (merged 2026-12-02): the Resources page's "changelog" link points to this repo's
+  CHANGELOG. Nothing is pending in the DSPH repo.
 - The DSPH CHANGELOG keeps the history up to the move and gets no further Explorer entries.
 
 ## Local setup
